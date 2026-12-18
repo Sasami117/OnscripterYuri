@@ -684,7 +684,7 @@ public class MainActivity extends AppCompatActivity {
                 if(encoding.equals("gbk")) button_gbk.setChecked(true);
                 else if(encoding.equals("sjis")) button_sjis.setChecked(true);
                 else if(encoding.equals("utf8")) button_utf8.setChecked(true);
-                else button_gbk.setChecked(true);
+                else button_sjis.setChecked(true);
                 button_scopedsavedir.setChecked(m_gameargs.getBoolean("scopedsavedir"));
                 button_alloweditargs.setChecked(m_gameargs.getBoolean("alloweditargs"));
                 text_gles2sharpness.setText(m_gameargs.getString("sharpness_value"));
@@ -695,7 +695,7 @@ public class MainActivity extends AppCompatActivity {
                 m_gameargs.put("ignorecutout", button_ignorecutout.isChecked());
                 m_gameargs.put("sharpness", button_gles2sharpness.isChecked());
                 m_gameargs.put("disablevideo", button_disablevideo.isChecked());
-                m_gameargs.put("encoding", button_utf8.isPressed() ? "utf8" : button_sjis.isPressed() ?  "sjis" : "gbk");
+                m_gameargs.put("encoding", button_utf8.isChecked() ? "utf8" : button_sjis.isChecked() ? "sjis" : "gbk");
                 m_gameargs.put("scopedsavedir", button_scopedsavedir.isChecked());
                 m_gameargs.put("alloweditargs", button_alloweditargs.isChecked());
                 String sharpness_value = text_gles2sharpness.getText().toString();
