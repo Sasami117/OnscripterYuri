@@ -6,6 +6,7 @@
     android:animateLayoutChanges="true"
     android:animationCache="true"
     android:background="@color/background"
+    android:fitsSystemWindows="true"
     android:orientation="vertical">
 
     <LinearLayout
